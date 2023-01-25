@@ -17,4 +17,4 @@ What this plugin can do:
 * Save the contact apply settings
 * Modify a specific contact
 * Save modified contact
-* 
+
